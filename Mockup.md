@@ -1,1 +1,0 @@
-* [Apresentação Mockup - TeleAgro](https://www.youtube.com/watch?v=sajijjDzXGM)
